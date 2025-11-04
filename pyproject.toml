@@ -43,7 +43,6 @@ numpy = [
     { version = ">=1.26.0", python = ">=3.12" },
 ]
 pillow = "^11.1.0"
-black = "^25.9.0"
 
 [tool.poetry.extras]
 pyarrow = ["pyarrow"]
@@ -60,6 +59,7 @@ pre-commit = "4.3.0"
 types-requests = "^2.31.0.20240218"
 pyarrow-stubs = ">=10.0.1.7,<20240831.0.0.0"
 mypy = "^1.9.0"
+black = "^25.9.0"
 
 [tool.poetry.group.tests]
 optional = true
